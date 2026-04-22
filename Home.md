@@ -26,11 +26,6 @@ assets/recolor/colors.json
 4. [r, g, b, a] format
 
 ### Current options:
-<details>
-  <summary>
-    Options
-  </summary>
-
 > xpText  
 > xpTextBackground  
 > xpAnvilTextFail  
@@ -61,5 +56,3 @@ Interpolates between these colors based on the durability
 > durabilityBarBroken  
 
 > damageColor  
-
-</details>
