@@ -45,6 +45,7 @@ World icon and Resource Pack hover background
 > containerTitle  
 > containerBackground  
 
+for <26.4
 > socialInteractionsPlayerBackground  
 > socialInteractionsPlayerBackgroundHidden  
 
